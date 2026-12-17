@@ -1,11 +1,10 @@
-## Hi there 👋
 <div align="center">
 
 <!-- Header Banner -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1d4ed8,100:0284c7&height=180&section=header&text=Naveen%20K&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Data%20Analyst%20%E2%80%A2%20Power%20BI%20Developer%20%E2%80%A2%20Data%20Engineer&descSize=16&descAlignY=62&animation=fadeIn" width="100%" alt="Naveen K Banner" />
 
 <!-- Animated Role Tagline -->
-<a href="https://naveenk.github.io/">
+<a href="https://naveen-1906.github.io/Naveen_Portfolio/">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=640&lines=Transforming+Complex+Datasets+into+Executive+Dashboards;Power+BI+%7C+DAX+%7C+SQL+%7C+Microsoft+Azure+%7C+Python;Open+to+Full-Time+Data+Analyst+%26+BI+Developer+Roles" alt="Typing SVG" />
 </a>
 
@@ -13,8 +12,8 @@
 
 <!-- Quick Links -->
 <p>
-  <a href="https://naveenk.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-naveenk.github.io-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
+  <a href="https://naveen-1906.github.io/Naveen_Portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-Live_Site-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://www.linkedin.com/in/naveen-k-122a49325/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
